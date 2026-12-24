@@ -16,6 +16,9 @@
         get-netIPconfiguration | Format-Table -Wrap | out-gridview
 
 
+# 2 Find hard drive, SSD and NVMe serial numbers
+Get-CimInstance -ClassName Win32_DiskDrive | Select-Object Index, Model, SerialNumber
+
 
 
 
