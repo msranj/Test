@@ -15,13 +15,18 @@
         # View IP configuration
         get-netIPconfiguration | Format-Table -Wrap | out-gridview
 
+# Hardware details
 
 # 2 Find hard drive, SSD and NVMe serial numbers
 Get-CimInstance -ClassName Win32_DiskDrive | Select-Object Index, Model, SerialNumber
+#3 Find RAM serial numbers
+Get-CimInstance -ClassName Win32_PhysicalMemory | Select-Object DeviceLocator, Manufacturer, PartNumber, SerialNumber
 
+# Find the motherboard serial number
+Get-CimInstance -ClassName Win32_BaseBoard | Select-Object Manufacturer, Product, SerialNumber
 
-
-
+# Find CD/DVD drive serial numbers
+Get-CimInstance -ClassName Win32_CDROMDrive | Select-Object Drive, Name, Manufacturer, MediaType, SerialNumber
 
 
 
