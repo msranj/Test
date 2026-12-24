@@ -28,6 +28,11 @@ Get-CimInstance -ClassName Win32_BaseBoard | Select-Object Manufacturer, Product
 # Find CD/DVD drive serial numbers
 Get-CimInstance -ClassName Win32_CDROMDrive | Select-Object Drive, Name, Manufacturer, MediaType, SerialNumber
 
+# MAC addresses
+Get-NetAdapter | Select-Object Name, MacAddress
+
+# Disabled adapters
+Get-NetAdapter -IncludeHidden | Where-Object Status -eq 'Disabled'
 
 
                                                                                                                        
