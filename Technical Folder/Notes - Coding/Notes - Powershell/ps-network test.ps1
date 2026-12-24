@@ -15,9 +15,26 @@
         # View IP configuration
         get-netIPconfiguration | Format-Table -Wrap | out-gridview
 
+
+#2. Test-NetConnection
+# Test-NetConnection host -Port 443 tells you whether a specific port is reachable
+test-netconnection google.com -Port 443
+
+# get-netipaddress 
+# provides comprehensive information about both IPv4 and IPv6 addresses for all network adapters
+get-netipaddress | Format-Table -AutoSize
+
+
+
+
+
+
+
+
+
 # Hardware details
 
-# 2 Find hard drive, SSD and NVMe serial numbers
+#  Find hard drive, SSD and NVMe serial numbers
 Get-CimInstance -ClassName Win32_DiskDrive | Select-Object Index, Model, SerialNumber
 #3 Find RAM serial numbers
 Get-CimInstance -ClassName Win32_PhysicalMemory | Select-Object DeviceLocator, Manufacturer, PartNumber, SerialNumber
