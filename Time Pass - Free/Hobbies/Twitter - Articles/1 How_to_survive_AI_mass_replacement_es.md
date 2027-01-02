@@ -1,3 +1,5 @@
+#### source: https://x.com/thedankoe/article/2069186019560394833
+
 Unfortunately, all jobs will be gone in like the next 5 seconds.
 
 At least that’s what it feels like if you take loud people on social media a bit too seriously - like my article title.
