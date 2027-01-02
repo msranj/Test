@@ -1,3 +1,5 @@
+#### Source: https://x.com/polymathinvest1/status/2056787808841273652
+
 # How to Remember Everything You Read
 
 *Summary of "How to Remember Everything You Read," Polymathinvestor.com, Nov 2025*
